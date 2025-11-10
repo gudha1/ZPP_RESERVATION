@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Reservation"
+  },
+  "ui5AppDetails": {
+    "appId": "zreservaion"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_7238313034708462359A66ABDA2406A24CB734C0_TM",
+    "semanticObject": "zreservaion",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_7238313034708462359A66ABDA2406A24CB734C0_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Reservation",
+        "subtitle": "ZMB21"
+      }
+    }
+  ]
+}

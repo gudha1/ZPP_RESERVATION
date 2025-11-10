@@ -1,0 +1,20 @@
+@EndUserText.label: 'service defination for RES'
+define service ZSERVICE_DEF_RES {
+  expose ZRES_COMPPONENT;
+  expose ZRES_ORDER;
+  expose ZRES_MATERIAL;
+  expose ZRES_MATERIAL_F4;
+  expose ZRES_Order_CDS       as Reservation_summary;
+  expose ZBOM_DATA1           as Bom_View;
+  expose ZPP_UNIT_CONVERSTION as UnitConverstion;
+  expose ZI_StorageLocation   as I_StorageLocation;
+  expose ZBOM_DATA_F4_MAT;
+  expose ZSUPP_F4             as supplier_f4;
+  expose ZRES_RESERVATION     as res_copy;
+  expose ZDOC_NUM             as document_number;
+  expose ZCOST_CENTER         as Cost_center;
+  expose ZASSET_NUMBER        as Asset_Number;
+  expose ZBATCH_F4            as batch_f4;
+  expose ZRESERVATION_CDS     as RESERVATION_CDS;
+  expose ZMM_PR_WBS_F4        as WBSF4;
+}
